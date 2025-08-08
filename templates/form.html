@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='/css/style.css') }}">
+</head>
+<body>
+      <h1>Форма реєстрації</h1>
+
+  <form method="post">
+    <input name="name" placeholder="Ім'я" required><br>
+    <input name="email" placeholder="Email" required><br>
+    <input name="phone" placeholder="Телефон (10 цифр)" required><br>
+    <input type="submit" value="Відправити">
+      <button onclick="window.location.href='/'">Назад</button>
+</body>
+</html>

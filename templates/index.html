@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computers</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='/css/style.css') }}">
+<!--  <link rel="stylesheet" href="./style15/reset.css">-->
+<!--  <link rel="stylesheet" href="./style15/15.css" />-->
+</head>
+<body>
+  <header class="header-bg">
+    <div class="container">
+      <div class="header">
+        <a class="header-logo" href="#">
+        <img src="{{ url_for('static', filename='images/logo.svg') }}">
+        </a>
+        <nav class="header-nav">
+          <a class="header-btn" href="#">Laptop</a>
+          <a class="header-btn" href="#">Contacts</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="block-title-bg">
+    <div class="container">
+      <div class="block-title">
+        <h1 class="block-title-h1">Computers</h1>
+      </div>
+    </div>
+  </section>
+
+  <section class="products-wrapper">
+    <div class="container">
+    <div class="products">
+      <div class="product">
+        <img src="{{ url_for('static', filename='images/Computer1.png') }}">
+        <p>53 999₴</p>
+      <button onclick="window.location.href='/form'">Відкрити форму</button>
+
+      </div>
+      <div class="product">
+        <img src="{{ url_for('static', filename='images/Computer2.png') }}">
+        <p>56 999₴</p>
+        <button>BUY</button>
+      </div>
+      <div class="product">
+        <img src="{{ url_for('static', filename='images/Computer3.png') }}">
+        <p>49 999₴</p>
+        <button>BUY</button>
+      </div>
+      <div class="product">
+        <img src="{{ url_for('static', filename='images/Computer4.png') }}">
+
+        <p>54 999₴</p>
+        <button>BUY</button>
+      </div>
+      <div class="product">
+        <img src="{{ url_for('static', filename='images/Computer5.png') }}">
+        <p>52 999₴</p>
+        <button>BUY</button>
+      </div>
+      <div class="product">
+        <img src="{{ url_for('static', filename='images/Computer6.png') }}">
+        <p>55 999₴</p>
+        <button>BUY</button>
+
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <section class="block-title-bg">
+    <div class="container">
+      <div class="block-title">
+        <h2 class="block-title-h1">Computers</h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="support-section">
+    <p>TO CONTACT SUPPORT, CLICK THE BUTTON BELOW</p>
+    <button class="support-btn">SUPPORT</button>
+  </section>
+
+  <footer>
+    <h2>YOU CAN FOUND US HERE:</h2>
+    <div class="socials">
+      <img src="{{ url_for('static', filename='images/Instagram.png') }}">
+      <img src="{{ url_for('static', filename='images/Facebook.png') }}">
+      <img src="{{ url_for('static', filename='images/TikTok.png') }}">
+    </div>
+  </footer>
+</body>
+</html>
+
+
